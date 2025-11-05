@@ -7,7 +7,7 @@ This repository contains an official implementation of our paper:
 ***Dynamic Legged Ball Manipulation on Rugged Terrains with Hierarchical Reinforcement Learning***.
 For more information, see our paper and video.
 
-<h3> <a href="https://github.com/locomanip-duet/locomanip-duet.github.io/blob/master/RoboDuet.pdf">📝 Paper</a> | <a href="https://locomanip-duet.github.io/"> 🌐 Website</a> | <a href="https://youtu.be/7Hf6mCO0mZU?si=6pKfS5zPOw_5GbGS"> 🎬 Video</a></h3>
+<h3> <a href="https://dribble-hrl.github.io/static/pdfs/Dribble_HRL_paper.pdf">📝 Paper</a> | <a href="https://dribble-hrl.github.io/"> 🌐 Website</a> | <a href="https://youtu.be/4sewohsXct8"> 🎬 Video</a></h3>
 
 </br>
 
