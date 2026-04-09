@@ -39,12 +39,6 @@ cd algo
 pip install -e .
 ```
 
-### 4. Optional utilities
-
-```bash
-pip install tensorboard
-```
-
 ## Usage
 
 ### Train
