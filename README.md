@@ -1,76 +1,85 @@
-# Dribble-HRL ⚽
+# ⚽ Dribble-HRL
 
-> [!IMPORTANT]  
-> Work in progress
+<p align="center">
+  <strong>Official implementation of</strong><br>
+  <em>Dynamic Legged Ball Manipulation on Rugged Terrains with Hierarchical Reinforcement Learning</em>
+</p>
 
-This repository contains an official implementation of our paper:
-***Dynamic Legged Ball Manipulation on Rugged Terrains with Hierarchical Reinforcement Learning***.
-For more information, see our paper and video.
+<p align="center">
+  <a href="https://arxiv.org/abs/2504.14989">📝 Paper</a>
+  &nbsp;|&nbsp;
+  <a href="https://dribble-hrl.github.io/">🌐 Website</a>
+  &nbsp;|&nbsp;
+  <a href="https://youtu.be/4sewohsXct8">🎬 Video</a>
+</p>
 
-<h3> <a href="https://dribble-hrl.github.io/static/pdfs/Dribble_HRL_paper.pdf">📝 Paper</a> | <a href="https://dribble-hrl.github.io/"> 🌐 Website</a> | <a href="https://youtu.be/4sewohsXct8"> 🎬 Video</a></h3>
+## Overview
 
-</br>
+
+The project focuses on legged ball manipulation over rugged terrain with a hierarchical reinforcement learning pipeline built on Isaac Gym.
 
 ## Installation
 
-### Create a new conda environment
-   
+### 1. Create a conda environment
+
 ```bash
 conda create -n Dribble-HRL python=3.8
 conda activate Dribble-HRL
 ```
 
-### Install Isaac Gym
+### 2. Install Isaac Gym
 
-Download the Isaac Gym from the [official website](https://developer.nvidia.com/isaac-gym) and follow the installation instructions.
+Download Isaac Gym from the [official website](https://developer.nvidia.com/isaac-gym) and complete its installation before installing this repository.
 
-### Install Dribble-HRL and its dependencies
+### 3. Install Dribble-HRL and dependencies
 
 ```bash
-[Dribble_HRL]$ pip install -e .
-[Dribble_HRL]$ cd algo 
-[algo]$ pip install -e .
+pip install -e .
+cd algo
+pip install -e .
 ```
 
-### Something else
+### 4. Optional utilities
+
 ```bash
 pip install tensorboard
 ```
-</br>
 
-## Run
+## Usage
+
 ### Train
 
 ```bash
 cd scripts
-python high_level_policy.py  # add --help to see more options
+python high_level_policy.py
 ```
 
-### Test
+To inspect available runtime options:
+
+```bash
+python high_level_policy.py --help
+```
+
+### Evaluate / Play
 
 ```bash
 cd scripts
-python play.py  # add --help to see more options
+python play.py
 ```
 
-</br>
+To inspect available runtime options:
+
+```bash
+python play.py --help
+```
+
+## TODO
+
+- [ ] Release cleaned training and evaluation code
+- [ ] Upload pretrained checkpoints
 
 ## Acknowledgement
-The base implementation for IsaacGym environment is largely borrowed from [DribbleBot](https://github.com/Improbable-AI/dribblebot). 
+
+The Isaac Gym environment implementation is largely borrowed from [DribbleBot](https://github.com/Improbable-AI/dribblebot).
 The PPO implementation is based on [rsl_rl](https://github.com/leggedrobotics/rsl_rl).
-We are deeply grateful for their contribution to the open-source community.
-
-</br>
-
-## Citation
-```
-@misc{zhu2025dynamicleggedballmanipulation,
-      title={Dynamic Legged Ball Manipulation on Rugged Terrains with Hierarchical Reinforcement Learning}, 
-      author={Dongjie Zhu and Zhuo Yang and Tianhang Wu and Luzhou Ge and Xuesong Li and Qi Liu and Xiang Li},
-      year={2025},
-      eprint={2504.14989},
-      archivePrefix={arXiv},
-      primaryClass={cs.RO},
-      url={https://arxiv.org/abs/2504.14989}, 
-}
-```
+We thank the authors and maintainers of these projects for their contributions to the open-source community.
